@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Для Мархи: почему я тебя люблю</title>
+<meta name="claude:search" content="Смешная романтическая страница для телефона, адресованная девушке по имени Марха: бурундук, у которого от каждого орешка раздуваются щёки, а вместе с ними появляются причины, почему автор любит свою девушку. Приглушённый сине-зелёный фон, карточки с обводкой, сухой шуточный тон. Похоже на мини-игру-открытку.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#cfe0dc; --ink:#1d2a2a; --card:#f6f1e7; --acc:#e9c46a; --title:#1d2a2a;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f3038;--title:#f6f1e7}}
+:root[data-theme="dark"]{--bg:#1f3038;--title:#f6f1e7}
+*,*::before,*::after{box-sizing:inherit}
+html,body{height:100%;margin:0}
+body{
+  background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-weight:800;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+  text-align:center;padding:18px 20px 22px;overflow:hidden;-webkit-tap-highlight-color:transparent;
+}
+h1{font-weight:900;font-size:clamp(22px,6vw,28px);line-height:1.15;margin:0;color:var(--title);letter-spacing:-.01em}
+.for{font-size:15px;margin-top:6px;color:var(--title);opacity:.75}
+#nuts{display:flex;gap:6px;justify-content:center;margin-top:10px;min-height:16px}
+#nuts span{width:10px;height:14px;border-radius:50% 50% 45% 45%;background:var(--title);opacity:.25;transition:opacity .3s,transform .3s}
+#nuts span.on{opacity:1;transform:scale(1.15)}
+#stage{width:min(88vw,360px);position:relative}
+#cat{width:100%;display:block;overflow:visible}
+#fig{transform-origin:50% 90%}
+#fig.chew{animation:chew .55s ease-out}
+@keyframes chew{0%,100%{transform:scale(1)}30%{transform:scale(1.05,.93)}65%{transform:scale(.97,1.04)}}
+.cheek{transform:scale(var(--s,1));transform-origin:center;transform-box:fill-box;transition:transform .6s cubic-bezier(.3,1.8,.5,1)}
+.eye{transform-origin:center;transform-box:fill-box;transition:transform .5s cubic-bezier(.3,1.8,.5,1)}
+.big .eye{transform:scale(1.4)}
+.hands.wave{animation:wave .4s ease-in-out 4}
+@keyframes wave{50%{transform:translateY(-14px)}}
+#bubble{
+  position:relative;background:var(--card);border:4px solid var(--ink);border-radius:22px;box-shadow:4px 4px 0 var(--ink);
+  padding:16px 18px;width:100%;max-width:380px;min-height:6.2em;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  font-size:clamp(22px,6.4vw,28px);line-height:1.2;
+}
+#bubble::before{content:"";position:absolute;top:-13px;left:50%;width:20px;height:20px;background:var(--card);border-left:4px solid var(--ink);border-top:4px solid var(--ink);transform:translateX(-50%) rotate(45deg)}
+#bubble.pop{animation:pop .45s cubic-bezier(.3,1.8,.5,1)}
+@keyframes pop{0%{transform:scale(.6) rotate(var(--r))}100%{transform:scale(1) rotate(var(--r))}}
+#ps{font-size:17px;opacity:.8;margin:0}
+#feed{
+  font:inherit;font-weight:900;font-size:22px;color:var(--ink);background:var(--acc);border:4px solid var(--ink);border-radius:999px;
+  padding:14px 34px;box-shadow:0 6px 0 var(--ink);cursor:pointer;transition:transform .1s,box-shadow .1s;
+}
+#feed:active{transform:translateY(5px);box-shadow:0 1px 0 var(--ink)}
+#feed:disabled{opacity:.7}
+#feed:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.fly{position:fixed;pointer-events:none;font-size:26px;z-index:9;left:0;top:0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Марха,<br>вот почему я тебя люблю</h1>
+  <div class="for">официальный отчёт, составлен специально для тебя</div>
+  <div id="nuts" aria-hidden="true"></div>
+</header>
+<div id="stage">
+<svg id="cat" viewBox="0 0 300 260" role="img" aria-label="Бурундук с большими щеками">
+ <g id="fig">
+  <ellipse cx="150" cy="238" rx="64" ry="34" fill="#c46a24" stroke="#3b1a0a" stroke-width="5"/>
+  <circle cx="92" cy="50" r="25" fill="#c46a24" stroke="#3b1a0a" stroke-width="5"/><circle cx="92" cy="52" r="11" fill="#ff8fb0"/>
+  <circle cx="208" cy="50" r="25" fill="#c46a24" stroke="#3b1a0a" stroke-width="5"/><circle cx="208" cy="52" r="11" fill="#ff8fb0"/>
+  <ellipse cx="150" cy="128" rx="84" ry="72" fill="#c46a24" stroke="#3b1a0a" stroke-width="5"/>
+  <g stroke="#3b1a0a" stroke-width="9" stroke-linecap="round" fill="none"><path d="M150 62v30"/><path d="M122 68q-5 12-3 26"/><path d="M178 68q5 12 3 26"/></g>
+  <g stroke="#3b1a0a" stroke-width="5">
+   <ellipse class="cheek" id="cl" cx="104" cy="152" rx="36" ry="30" fill="#ffdcae"/>
+   <ellipse class="cheek" id="cr" cx="196" cy="152" rx="36" ry="30" fill="#ffdcae"/>
+  </g>
+  <g id="eyes" stroke="#3b1a0a" stroke-width="4">
+   <g class="eye"><circle cx="118" cy="108" r="16" fill="#fff"/><circle cx="120" cy="110" r="8" fill="#3b1a0a" stroke="none"/><circle cx="123" cy="106" r="3" fill="#fff" stroke="none"/></g>
+   <g class="eye"><circle cx="182" cy="108" r="16" fill="#fff"/><circle cx="180" cy="110" r="8" fill="#3b1a0a" stroke="none"/><circle cx="183" cy="106" r="3" fill="#fff" stroke="none"/></g>
+  </g>
+  <ellipse cx="150" cy="138" rx="9" ry="7" fill="#e0405f" stroke="#3b1a0a" stroke-width="3"/>
+  <rect x="144" y="150" width="12" height="11" rx="2" fill="#fff" stroke="#3b1a0a" stroke-width="3"/>
+  <path d="M136 148q14 14 28 0" fill="none" stroke="#3b1a0a" stroke-width="4" stroke-linecap="round"/>
+  <g class="hands" id="hands" fill="#c46a24" stroke="#3b1a0a" stroke-width="5">
+   <ellipse cx="112" cy="222" rx="21" ry="15"/><ellipse cx="188" cy="222" rx="21" ry="15"/>
+  </g>
+ </g>
+</svg>
+</div>
+<div id="bubble" style="--r:-1.5deg"><span id="txt">Покорми бурундука, и он расскажет почему</span><p id="ps" hidden></p></div>
+<button id="feed" type="button">Дать орешек 🌰</button>
+<script>
+// ===== Редактируй здесь =====
+var REASONS = [
+  "Большие щёки",
+  "Любишь себя (прям как я)",
+  "Глаза большие такие (почти как щёки)",
+  "Голос прикольный",
+  "Красивые руки",
+  "Щёки прям огромные",
+  "Похожа на бурундука",
+  "Хорошая, короче"
+];
+var PS = "P.S. Сайт создал её любимый Адам";
+// ============================
+var i = -1, busy = false;
+var $ = function(id){ return document.getElementById(id); };
+var fig = $("fig"), cat = $("cat"), bubble = $("bubble"), txt = $("txt"), ps = $("ps"), btn = $("feed"), nuts = $("nuts");
+var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function drawNuts(n){
+  var h = "";
+  for (var k = 0; k < REASONS.length; k++) h += '<span class="' + (k < n ? "on" : "") + '"></span>';
+  nuts.innerHTML = h;
+}
+function particles(chars, n){
+  if (reduce) return;
+  var r = cat.getBoundingClientRect();
+  for (var k = 0; k < n; k++){
+    var s = document.createElement("span");
+    s.className = "fly"; s.textContent = chars[k % chars.length];
+    document.body.appendChild(s);
+    var x = r.left + r.width * (0.25 + Math.random() * 0.5), y = r.top + r.height * 0.5;
+    var dx = (Math.random() - 0.5) * 220, dy = -80 - Math.random() * 160;
+    s.animate([{transform:"translate("+x+"px,"+y+"px) scale(.5)",opacity:1},{transform:"translate("+(x+dx)+"px,"+(y+dy)+"px) scale(1.4)",opacity:0}],{duration:1300,delay:k*60,easing:"ease-out",fill:"both"});
+    setTimeout(function(el){ return function(){ el.remove(); }; }(s), 1500 + k * 60);
+  }
+}
+function vib(ms){ try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} }
+function reset(){
+  i = -1; cat.style.setProperty("--s", 1); fig.parentNode.classList.remove("big");
+  cat.classList.remove("big"); drawNuts(0);
+  txt.textContent = "Покорми бурундука, и он расскажет почему"; ps.hidden = true;
+  btn.textContent = "Дать орешек 🌰";
+}
+function reveal(){
+  i++;
+  cat.style.setProperty("--s", (1 + (i + 1) * 0.12).toFixed(2));
+  if (i >= 2) cat.classList.add("big");
+  fig.classList.remove("chew"); void fig.offsetWidth; fig.classList.add("chew");
+  $("hands").classList.toggle("wave", i === 4);
+  drawNuts(i + 1);
+  txt.textContent = REASONS[i];
+  bubble.style.setProperty("--r", (i % 2 ? 1.5 : -1.5) + "deg");
+  bubble.classList.remove("pop"); void bubble.offsetWidth; bubble.classList.add("pop");
+  vib(i === REASONS.length - 1 ? [40, 40, 80] : 30);
+  if (i === 3) particles(["♪", "♫"], 4);
+  if (i === REASONS.length - 1){
+    particles(["🌰"], 4);
+    ps.textContent = PS; ps.hidden = false; btn.textContent = "Ещё раз сначала";
+  }
+  busy = false; btn.disabled = false;
+}
+btn.addEventListener("click", function(){
+  if (busy) return;
+  if (i >= REASONS.length - 1){ reset(); return; }
+  busy = true; btn.disabled = true;
+  var nut = document.createElement("span");
+  nut.className = "fly"; nut.textContent = "🌰"; document.body.appendChild(nut);
+  var b = btn.getBoundingClientRect(), c = cat.getBoundingClientRect();
+  var x0 = b.left + b.width / 2 - 13, y0 = b.top, x1 = c.left + c.width / 2 - 13, y1 = c.top + c.height * 0.58;
+  if (reduce){ nut.remove(); reveal(); return; }
+  var a = nut.animate([
+    {transform:"translate("+x0+"px,"+y0+"px) scale(1.3) rotate(0)"},
+    {transform:"translate("+x1+"px,"+y1+"px) scale(.4) rotate(540deg)"}
+  ],{duration:520,easing:"cubic-bezier(.4,-0.3,.6,1)",fill:"forwards"});
+  a.onfinish = function(){ nut.remove(); reveal(); };
+});
+drawNuts(0);
+</script>
+</body>
+</html>
